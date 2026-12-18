@@ -1,0 +1,27 @@
+.coach-chats { padding: 0; min-width: 0; }
+.coach-chats summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 20px; list-style: none; min-height: 66px; }
+.coach-chats summary::-webkit-details-marker { display: none; }
+.coach-chats summary > div { display: grid; gap: 2px; min-width: 0; }
+.coach-chats summary > div > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 60vw; color: var(--muted); font-size: .87rem; }
+.coach-chat-count { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); }
+.coach-chats[open] .coach-chat-count svg { transform: rotate(180deg); }
+.coach-chats-body { border-top: 1px solid var(--line); padding: 8px 12px 12px; }
+.coach-chats-tools { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-inline: 6px; }
+.coach-chats-tools p, .coach-chats-empty { color: var(--muted); font-size: .88rem; }
+.coach-chats-empty { padding: 8px; }
+.coach-chat-list { display: grid; gap: 5px; max-height: 340px; overflow-y: auto; overscroll-behavior: contain; scroll-padding-block: 8px; }
+.coach-chat-list > li { display: flex; align-items: center; gap: 4px; border: 1px solid transparent; border-radius: 10px; min-width: 0; }
+.coach-chat-list > li.is-selected { border-color: var(--line); background: var(--lavender-soft); }
+.coach-chat-open { display: grid; text-align: start; gap: 4px; padding: 10px; flex: 1; min-width: 0; border-radius: 9px; min-height: 62px; }
+.coach-chat-open:hover { background: var(--lavender-soft); }
+.coach-chat-title { display: block; overflow-wrap: anywhere; font-weight: 700; font-size: .91rem; }
+.coach-chat-title svg { display: inline; margin-inline-end: 5px; vertical-align: -.1em; }
+.coach-chat-date { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; color: var(--muted); font-size: .78rem; }
+.coach-chat-date strong { color: var(--iris); }
+.coach-chat-controls { display: flex; flex-shrink: 0; padding-inline-end: 3px; }
+.coach-history-waiting { margin: 12px 20px; padding: 14px; border: 1px solid var(--line); border-radius: 11px; display: grid; justify-items: start; gap: 10px; background: var(--lavender-soft); }
+.coach-history-loading { padding: 18px 20px; }
+.coach-turn-state { display: block; color: var(--muted); font-size: .8rem; margin-top: 6px; }
+.coach-chat-delete { display: grid; gap: 16px; }
+.coach-chat-delete > p { overflow-wrap: anywhere; }
+@media (max-width: 500px) { .coach-chats summary { padding: 13px 15px; } .coach-chats-body { padding-inline: 5px; } .coach-chat-open { padding-inline: 8px; } }

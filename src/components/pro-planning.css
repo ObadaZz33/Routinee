@@ -1,0 +1,43 @@
+.pro-suggestion-reason { display: block; margin-top: 7px; color: var(--iris-dark); line-height: 1.5; }
+.pro-planning-note { display: flex; align-items: center; gap: 8px; padding: 10px 12px; border-radius: 10px; background: var(--lavender-soft); color: var(--iris-dark); font-size: .84rem; }
+.pro-weekly-insights { grid-column: 1 / -1; }
+.pro-weekly-insights .panel-message { display: grid; gap: 10px; justify-items: start; }
+.pro-insight-metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.pro-insight-metrics > div { display: grid; gap: 3px; padding: 15px; border-radius: 12px; background: var(--paper); }
+.pro-insight-metrics strong { color: var(--iris-dark); font-size: 1.45rem; line-height: 1.2; }
+.pro-insight-metrics span { color: var(--muted); font-size: .77rem; line-height: 1.4; }
+.pro-insight-focus { display: flex; align-items: center; gap: 7px; margin-top: 16px; font-size: .85rem; }
+.pro-insight-next { display: flex; align-items: flex-start; gap: 9px; margin-top: 16px; padding: 14px; border-radius: 12px; background: var(--lavender-soft); color: var(--iris-dark); font-size: .88rem; }
+.pro-insight-next span { display: grid; gap: 3px; }
+.pro-insight-footnote { display: flex; align-items: center; gap: 6px; margin-top: 12px; color: var(--muted); font-size: .72rem; }
+.pro-insight-period { display: inline-flex; flex-wrap: wrap; gap: 3px; margin: 0 0 14px; padding: 3px; border: 1px solid var(--line); border-radius: 11px; background: var(--paper); }
+.pro-insight-period .button { min-height: 36px; padding: 6px 11px; font-size: .78rem; }
+.pro-insight-period [aria-pressed="true"] { color: var(--white); background: var(--iris); }
+.pro-four-week-trend h3 { margin: 0 0 12px; color: var(--ink); font-size: 1rem; }
+.pro-four-week-trend .pro-insight-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.pro-trend-weeks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 9px; margin-top: 14px; }
+.pro-trend-week { min-width: 0; padding: 12px; border: 1px solid var(--line); border-radius: 12px; }
+.pro-trend-week h4 { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 5px; margin: 0 0 10px; color: var(--iris-dark); font-size: .82rem; }
+.pro-trend-week h4 span { color: var(--muted); font-size: .68rem; font-weight: 500; }
+.pro-trend-week p { margin: 7px 0 3px; color: var(--muted); font-size: .74rem; }
+.pro-trend-track { height: 5px; overflow: hidden; border-radius: 100px; background: var(--lavender-soft); }
+.pro-trend-track span { display: block; height: 100%; border-radius: inherit; background: var(--iris); }
+.pro-trend-track.focus span { background: var(--coral); }
+.goal-milestones { display: grid; gap: 10px; margin-top: 16px; padding: 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--paper); }
+.goal-milestone-heading { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.goal-milestone-heading > strong, .goal-milestone-status { display: inline-flex; align-items: center; gap: 5px; }
+.goal-milestone-heading > strong { color: var(--iris-dark); font-size: .85rem; }
+.goal-milestone-status { color: var(--iris-dark); font-size: .73rem; font-weight: 700; }
+.goal-milestone-status.behind, .goal-milestone-status.overdue { color: var(--coral-dark); }
+.goal-milestone-warning { margin: 0; color: var(--coral-dark); font-size: .78rem; line-height: 1.5; }
+.goal-milestone-copy { margin: 0; color: var(--muted); font-size: .8rem; line-height: 1.5; }
+.goal-milestone-copy strong { color: var(--ink); }
+.goal-milestone-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin: 0; padding: 0; list-style: none; }
+.goal-milestone-list li { display: grid; gap: 2px; padding: 8px 10px; border-radius: 9px; background: var(--lavender-soft); min-width: 0; }
+.goal-milestone-list time { color: var(--muted); font-size: .7rem; }
+.goal-milestone-list strong { overflow-wrap: anywhere; color: var(--iris-dark); font-size: .77rem; }
+.goal-milestones small { color: var(--muted); font-size: .69rem; line-height: 1.45; }
+.goal-milestone-error { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; }
+.goal-milestone-error p { margin: 0; }
+@media (max-width: 760px) { .pro-insight-metrics, .pro-four-week-trend .pro-insight-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); } .pro-trend-weeks { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 420px) { .pro-insight-metrics > div { padding: 11px; } .pro-insight-metrics strong { font-size: 1.2rem; } .goal-milestone-list, .pro-trend-weeks { grid-template-columns: 1fr; } }

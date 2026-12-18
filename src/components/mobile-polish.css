@@ -1,0 +1,55 @@
+.coach-page .coach-transcript {
+  min-height: min(250px, 40dvh);
+  max-height: clamp(240px, 56dvh, 680px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior-y: contain;
+  scrollbar-gutter: stable;
+  scroll-padding-block: 20px;
+}
+.coach-transcript:focus-visible { outline-offset: -4px; }
+.coach-message, .coach-message-body, .coach-context p, .coach-toolbar-title, .coach-privacy p { min-width: 0; overflow-wrap: anywhere; }
+.coach-privacy > svg, .coach-context > svg, .coach-chat-title > svg { flex-shrink: 0; }
+.coach-latest { display: flex; justify-content: center; padding: 8px 16px 12px; border-top: 1px solid var(--line); }
+.coach-latest .button { min-height: 44px; font-size: .85rem; }
+.coach-page[data-keyboard-open] { padding-bottom: var(--coach-keyboard-inset, 0px); }
+.coach-page[data-keyboard-open] .coach-composer textarea { min-height: 80px; max-height: min(160px, calc(var(--coach-visible-height) * .32)); }
+.coach-chat-list { overflow-x: hidden; }
+.coach-chat-count { flex-shrink: 0; }
+.coach-chat-controls .icon-button { min-width: 44px; min-height: 44px; }
+
+.dialog {
+  max-height: calc(var(--dialog-visible-height, 100dvh) - max(28px, env(safe-area-inset-top)) - max(26px, env(safe-area-inset-bottom)));
+  overscroll-behavior: contain;
+  scroll-padding-block: 72px 20px;
+}
+.dialog-header { position: sticky; top: 0; z-index: 2; background: var(--white); padding-block: 8px; }
+.dialog-header h2 { min-width: 0; overflow-wrap: anywhere; }
+.dialog-header .icon-button { flex-shrink: 0; }
+.dialog :is(input, select, textarea, button) { scroll-margin-block: 12px; }
+.dialog :is(input[type="date"], input[type="time"]) { direction: ltr; text-align: start; unicode-bidi: isolate; max-width: 100%; }
+.dialog-with-footer[open] { display: flex; flex-direction: column; overflow: hidden; }
+.dialog-with-footer .dialog-inner { min-height: 0; overflow: auto; scrollbar-gutter: stable; overscroll-behavior: contain; scroll-padding-block: 70px 16px; }
+.dialog-footer { flex: none; display: grid; gap: 8px; padding: 10px 20px max(12px, env(safe-area-inset-bottom)); border-top: 1px solid var(--line); background: var(--white); }
+.dialog[data-closing] .dialog-footer { pointer-events: none; }
+.dialog[data-keyboard-open] { top: calc(var(--dialog-visible-top, 0px) + 8px); bottom: auto; margin: 0 auto; max-height: calc(var(--dialog-visible-height, 100dvh) - 16px); border-radius: 18px; }
+.dialog[data-keyboard-open] .dialog-footer { padding-bottom: 10px; }
+.task-more { border-top: 1px solid var(--line); }
+.task-more > summary { min-height: 44px; padding-block: 12px; color: var(--iris-dark); font-weight: 700; cursor: pointer; }
+.task-more-fields { display: grid; gap: 15px; margin-top: 6px; }
+.task-reminder-default { display: block; margin-top: 4px; color: var(--muted); font-size: .81rem; font-weight: 500; }
+.task-more[open] .task-reminder-default { display: none; }
+
+@media (max-width: 700px) {
+  .dialog-footer { padding-inline: max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-right)); }
+  .dialog { max-height: calc(var(--dialog-visible-height, 100dvh) - max(14px, env(safe-area-inset-top))); }
+  .coach-composer-wrap, .coach-composer-footer, .coach-plan-action { min-width: 0; }
+  .coach-composer-footer { flex-wrap: wrap; }
+  .coach-composer-footer > p { flex: 1 1 110px; }
+  .coach-composer-footer > .button { min-height: 44px; }
+  .coach-page .coach-transcript { max-height: clamp(160px, 52dvh, 560px); }
+  .coach-chat-list { max-height: min(340px, 50dvh); }
+}
+@media (max-width: 380px) {
+  .dialog .form-grid, .dialog .coach-plan-fields { grid-template-columns: minmax(0, 1fr); }
+}
